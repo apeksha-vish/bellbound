@@ -1,10 +1,19 @@
 import { expect, test } from '@playwright/test';
 
-test('engine scene loads, renders and resizes without errors', async ({ page }) => {
+test('menu, setup, and sandbox load without runtime errors', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
-  const canvas = page.getByRole('img', { name: 'Bellbound engine test scene' });
+  await expect(page.getByRole('heading', { name: 'BELLBOUND' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Continue' })).toBeDisabled();
+  await expect(page.locator('.menu-content')).toHaveCSS('opacity', '1');
+  await page.screenshot({ path: 'test-results/menu-desktop.png' });
+  await page.getByRole('button', { name: 'New Story' }).click();
+  await expect(page.getByLabel('Your name')).toHaveValue('Aarav');
+  await page.getByRole('button', { name: 'Begin Story' }).click();
+  await expect(page.getByRole('heading', { name: 'An Ordinary Morning' })).toBeVisible();
+  await page.getByRole('button', { name: 'Enter scene' }).click();
+  const canvas = page.locator('canvas[aria-label="Bellbound engine test scene"]');
   await expect(page.getByRole('status')).toContainText('WASD');
   await expect(canvas).toBeVisible();
   const initial = await canvas.boundingBox();
@@ -13,4 +22,41 @@ test('engine scene loads, renders and resizes without errors', async ({ page }) 
   await page.setViewportSize({ width: 800, height: 600 });
   await expect.poll(async () => (await canvas.boundingBox())?.width).toBe(800);
   expect(errors).toEqual([]);
+});
+
+test('names and continue persist after refresh', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'New Story' }).click();
+  await page.getByLabel('Your name').fill('आरव');
+  await page.getByRole('button', { name: 'Begin Story' }).click();
+  await page.reload();
+  await expect(page.getByText('Welcome back, आरव.')).toBeVisible();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await expect(page.getByRole('heading', { name: 'An Ordinary Morning' })).toBeVisible();
+});
+
+test('settings persist and future chapters remain locked', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Settings' }).click();
+  await page.getByLabel('Reduced motion').check();
+  await page.reload();
+  await page.getByRole('button', { name: 'Settings' }).click();
+  await expect(page.getByLabel('Reduced motion')).toBeChecked();
+  await page.getByRole('button', { name: 'Back' }).click();
+  await page.getByRole('button', { name: 'Chapter Selection' }).click();
+  await expect(page.locator('.chapter-list li')).toHaveCount(10);
+  await expect(page.locator('.chapter-list li').first()).toContainText('Coming soon');
+});
+
+test('pause returns to menu and enables continue', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'New Story' }).click();
+  await page.getByRole('button', { name: 'Begin Story' }).click();
+  await page.getByRole('button', { name: 'Enter scene' }).click();
+  await expect(page.locator('canvas')).toBeVisible();
+  await page.getByRole('button', { name: 'Pause' }).click();
+  await expect(page.getByRole('heading', { name: 'Paused' })).toBeVisible();
+  await page.getByRole('button', { name: 'Return to Main Menu' }).click();
+  await expect(page.getByRole('heading', { name: 'BELLBOUND' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Continue' })).toBeEnabled();
 });

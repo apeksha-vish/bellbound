@@ -10,8 +10,9 @@ import { CreateBox } from '@babylonjs/core/Meshes/Builders/boxBuilder';
 import { CreateSphere } from '@babylonjs/core/Meshes/Builders/sphereBuilder';
 import '@babylonjs/core/Collisions/collisionCoordinator';
 import { playerHeight, roomSize, wallCenter, wallHeight, wallThickness } from './config';
+import type { Settings } from '../app/data';
 
-export function startScene(canvas: HTMLCanvasElement, status: (message: string) => void): () => void {
+export function startScene(canvas: HTMLCanvasElement, status: (message: string) => void, settings: Settings): () => void {
   let engine: Engine | undefined;
   let scene: Scene | undefined;
   let diagnostics: HTMLDivElement | undefined;
@@ -28,8 +29,11 @@ export function startScene(canvas: HTMLCanvasElement, status: (message: string) 
     camera.setTarget(new Vector3(0, playerHeight, 0));
     camera.minZ = 0.05;
     camera.maxZ = 100;
+    camera.fov = settings.fov * Math.PI / 180;
     scene.activeCamera = camera;
     camera.attachControl(canvas, true);
+    const mouse = camera.inputs.attached.mouse as { angularSensibility?: number } | undefined;
+    if (mouse) mouse.angularSensibility = 1 / settings.mouseSensitivity;
     camera.keysUp = [87]; camera.keysDown = [83]; camera.keysLeft = [65]; camera.keysRight = [68];
     camera.applyGravity = true;
     camera.checkCollisions = true;
