@@ -30,6 +30,7 @@ export function startScene(canvas: HTMLCanvasElement, status: (message: string) 
     camera.minZ = 0.05;
     camera.maxZ = 100;
     camera.fov = settings.fov * Math.PI / 180;
+    camera.speed = settings.walkSpeed;
     scene.activeCamera = camera;
     camera.attachControl(canvas, true);
     const mouse = camera.inputs.attached.mouse as { angularSensibility?: number } | undefined;

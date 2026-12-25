@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { chapters, createSave, defaultProfile, defaultSettings, isChapterAvailable, profileSchema, readSave, readSettings, SAVE_KEY, SETTINGS_KEY, writeSave, writeSettings } from './data';
+import { chapters, createSave, defaultProfile, defaultSettings, isChapterAvailable, mouseSensitivityDefault, mouseSensitivityMax, mouseSensitivityMin, profileSchema, readSave, readSettings, SAVE_KEY, SETTINGS_KEY, writeSave, writeSettings } from './data';
 
 function memoryStorage() {
   const values = new Map<string, string>();
@@ -36,6 +36,20 @@ describe('local persistence', () => {
     expect(readSettings(storage).fov).toBe(90);
     storage.setItem(SETTINGS_KEY, '{broken');
     expect(readSettings(storage)).toEqual(defaultSettings);
+  });
+  it('migrates older, overly fast sensitivity without losing other settings', () => {
+    const storage = memoryStorage();
+    storage.setItem(SETTINGS_KEY, JSON.stringify({ ...defaultSettings, mouseSensitivity: 0.004, fov: 90 }));
+    expect(readSettings(storage)).toMatchObject({ mouseSensitivity: mouseSensitivityDefault, fov: 90 });
+    expect(mouseSensitivityMin).toBeLessThan(mouseSensitivityDefault);
+    expect(mouseSensitivityDefault).toBeLessThan(mouseSensitivityMax);
+  });
+  it('adds a comfortable walking speed to older saved settings', () => {
+    const storage = memoryStorage();
+    const olderSettings: Partial<typeof defaultSettings> = { ...defaultSettings };
+    delete olderSettings.walkSpeed;
+    storage.setItem(SETTINGS_KEY, JSON.stringify(olderSettings));
+    expect(readSettings(storage).walkSpeed).toBe(0.3);
   });
 });
 
