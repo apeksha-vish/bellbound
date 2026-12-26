@@ -53,7 +53,8 @@ describe('local persistence', () => {
   });
 });
 
-it('keeps all planned story chapters locked until implemented', () => {
+it('makes Chapter 01 available while later chapters remain locked', () => {
   expect(chapters).toHaveLength(10);
-  expect(chapters.every((_, index) => !isChapterAvailable(index + 1))).toBe(true);
+  expect(isChapterAvailable(1)).toBe(true);
+  expect(chapters.slice(1).every((_, index) => !isChapterAvailable(index + 2))).toBe(true);
 });

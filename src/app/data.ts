@@ -17,8 +17,7 @@ export const mouseSensitivityMin = 0.000025;
 export const mouseSensitivityMax = 0.0008;
 export const mouseSensitivityDefault = 0.0002;
 export function isChapterAvailable(chapter: number): boolean {
-  void chapter;
-  return false; // No story chapter is implemented; the sandbox is separate.
+  return chapter === 1;
 }
 
 export const settingsSchema = z.object({

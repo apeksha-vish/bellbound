@@ -13,7 +13,7 @@ test('menu, setup, and sandbox load without runtime errors', async ({ page }) =>
   await expect(page.getByLabel('Your name')).toHaveValue('Aarav');
   await page.getByRole('button', { name: 'Begin Story' }).click();
   await expect(page.getByRole('heading', { name: 'An Ordinary Morning' })).toBeVisible();
-  await page.getByRole('button', { name: 'Begin morning' }).click();
+  await page.getByRole('button', { name: 'Enter Chapter 01' }).click();
   const canvas = page.locator('canvas[aria-label="Bellbound Chapter 01 scene"]');
   await expect(page.getByRole('status')).toContainText('WASD');
   await expect(canvas).toBeVisible();
@@ -49,32 +49,38 @@ test('settings persist and future chapters remain locked', async ({ page }) => {
   await page.getByRole('button', { name: 'Back' }).click();
   await page.getByRole('button', { name: 'Chapter Selection' }).click();
   await expect(page.locator('.chapter-list li')).toHaveCount(10);
-  await expect(page.locator('.chapter-list li').first()).toContainText('Coming soon');
+  await expect(page.locator('.chapter-list li').first()).toContainText('Available');
+  await expect(page.locator('.chapter-list li').nth(1)).toContainText('Coming soon');
+  await page.locator('.chapter-entry').click();
+  await expect(page.getByRole('heading', { name: 'Make this story yours.' })).toBeVisible();
 });
 
 test('pause returns to menu and enables continue', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'New Story' }).click();
   await page.getByRole('button', { name: 'Begin Story' }).click();
-  await page.getByRole('button', { name: 'Begin morning' }).click();
+  await page.getByRole('button', { name: 'Enter Chapter 01' }).click();
   await expect(page.locator('canvas')).toBeVisible();
   await page.getByRole('button', { name: 'Pause' }).click();
   await expect(page.getByRole('heading', { name: 'Paused' })).toBeVisible();
   await page.getByRole('button', { name: 'Return to Main Menu' }).click();
   await expect(page.getByRole('heading', { name: 'BELLBOUND' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Continue' })).toBeEnabled();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Enter Chapter 01' }).click();
+  await expect(page.locator('canvas')).toHaveCount(1);
 });
 
 test('alarm interaction advances and restores the first checkpoint', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'New Story' }).click();
   await page.getByRole('button', { name: 'Begin Story' }).click();
-  await page.getByRole('button', { name: 'Begin morning' }).click();
-  await expect(page.getByText('E · Turn off alarm')).toBeVisible();
+  await page.getByRole('button', { name: 'Enter Chapter 01' }).click();
+  await expect(page.getByText(/Turn off alarm/)).toBeVisible();
   await page.keyboard.press('e');
   await expect(page.getByText('Pick up your schoolbag.')).toBeVisible();
   await page.reload();
   await page.getByRole('button', { name: 'Continue' }).click();
-  await page.getByRole('button', { name: 'Begin morning' }).click();
+  await page.getByRole('button', { name: 'Enter Chapter 01' }).click();
   await expect(page.getByText('Pick up your schoolbag.')).toBeVisible();
 });
