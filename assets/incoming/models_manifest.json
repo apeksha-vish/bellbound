@@ -1,0 +1,4021 @@
+[
+  {
+    "name": "Building1_Large",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building1_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building1_Large.glb",
+    "relative_glb_path": "building/Blends/Building1_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building1_Small",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building1_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building1_Small.glb",
+    "relative_glb_path": "building/Blends/Building1_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building2_Large",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building2_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building2_Large.glb",
+    "relative_glb_path": "building/Blends/Building2_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building2_Small",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building2_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building2_Small.glb",
+    "relative_glb_path": "building/Blends/Building2_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building3_Big",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building3_Big.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building3_Big.glb",
+    "relative_glb_path": "building/Blends/Building3_Big.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building3_Small",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building3_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building3_Small.glb",
+    "relative_glb_path": "building/Blends/Building3_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Building4",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\Building4.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\Building4.glb",
+    "relative_glb_path": "building/Blends/Building4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House1",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\House1.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\House1.glb",
+    "relative_glb_path": "building/Blends/House1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House2",
+    "category": "building",
+    "source_blend": "D:\\Models\\building\\Blends\\House2.blend",
+    "glb_path": "D:\\Models\\glb models\\building\\Blends\\House2.glb",
+    "relative_glb_path": "building/Blends/House2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Cop",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\Cop.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\Cop.glb",
+    "relative_glb_path": "car/Blends/Cop.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalCar1",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\NormalCar1.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\NormalCar1.glb",
+    "relative_glb_path": "car/Blends/NormalCar1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalCar2",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\NormalCar2.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\NormalCar2.glb",
+    "relative_glb_path": "car/Blends/NormalCar2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SportsCar",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\SportsCar.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\SportsCar.glb",
+    "relative_glb_path": "car/Blends/SportsCar.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SportsCar2",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\SportsCar2.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\SportsCar2.glb",
+    "relative_glb_path": "car/Blends/SportsCar2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SUV",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\SUV.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\SUV.glb",
+    "relative_glb_path": "car/Blends/SUV.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Taxi",
+    "category": "car",
+    "source_blend": "D:\\Models\\car\\Blends\\Taxi.blend",
+    "glb_path": "D:\\Models\\glb models\\car\\Blends\\Taxi.glb",
+    "relative_glb_path": "car/Blends/Taxi.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Female_Alternative",
+    "category": "female",
+    "source_blend": "D:\\Models\\female\\Blend\\Female_Alternative.blend",
+    "glb_path": "D:\\Models\\glb models\\female\\Blend\\Female_Alternative.glb",
+    "relative_glb_path": "female/Blend/Female_Alternative.glb",
+    "is_rigged": true,
+    "animations": [
+      "Female_Clapping",
+      "Female_Death",
+      "Female_Idle",
+      "Female_Jump",
+      "Female_Punch",
+      "Female_Roll",
+      "Female_Run",
+      "Female_RunningJump",
+      "Female_Sitting",
+      "Female_Standing",
+      "Female_SwordSlash",
+      "Female_Walk"
+    ]
+  },
+  {
+    "name": "Female_Casual",
+    "category": "female",
+    "source_blend": "D:\\Models\\female\\Blend\\Female_Casual.blend",
+    "glb_path": "D:\\Models\\glb models\\female\\Blend\\Female_Casual.glb",
+    "relative_glb_path": "female/Blend/Female_Casual.glb",
+    "is_rigged": true,
+    "animations": [
+      "Female_Clapping",
+      "Female_Death",
+      "Female_Idle",
+      "Female_Jump",
+      "Female_Punch",
+      "Female_Roll",
+      "Female_Run",
+      "Female_RunningJump",
+      "Female_Sitting",
+      "Female_Standing",
+      "Female_SwordSlash",
+      "Female_Walk"
+    ]
+  },
+  {
+    "name": "Female_Dress",
+    "category": "female",
+    "source_blend": "D:\\Models\\female\\Blend\\Female_Dress.blend",
+    "glb_path": "D:\\Models\\glb models\\female\\Blend\\Female_Dress.glb",
+    "relative_glb_path": "female/Blend/Female_Dress.glb",
+    "is_rigged": true,
+    "animations": [
+      "Female_Clapping",
+      "Female_Death",
+      "Female_Idle",
+      "Female_Jump",
+      "Female_Punch",
+      "Female_Roll",
+      "Female_Run",
+      "Female_RunningJump",
+      "Female_Sitting",
+      "Female_Standing",
+      "Female_SwordSlash",
+      "Female_Walk"
+    ]
+  },
+  {
+    "name": "Female_TankTop",
+    "category": "female",
+    "source_blend": "D:\\Models\\female\\Blend\\Female_TankTop.blend",
+    "glb_path": "D:\\Models\\glb models\\female\\Blend\\Female_TankTop.glb",
+    "relative_glb_path": "female/Blend/Female_TankTop.glb",
+    "is_rigged": true,
+    "animations": [
+      "Female_Clapping",
+      "Female_Death",
+      "Female_Idle",
+      "Female_Jump",
+      "Female_Punch",
+      "Female_Roll",
+      "Female_Run",
+      "Female_RunningJump",
+      "Female_Sitting",
+      "Female_Standing",
+      "Female_SwordSlash",
+      "Female_Walk"
+    ]
+  },
+  {
+    "name": "Smooth_Female_TankTop",
+    "category": "female",
+    "source_blend": "D:\\Models\\female\\Blend\\Smooth_Female_TankTop.blend",
+    "glb_path": "D:\\Models\\glb models\\female\\Blend\\Smooth_Female_TankTop.glb",
+    "relative_glb_path": "female/Blend/Smooth_Female_TankTop.glb",
+    "is_rigged": true,
+    "animations": [
+      "Female_Clapping",
+      "Female_Death",
+      "Female_Idle",
+      "Female_Jump",
+      "Female_Punch",
+      "Female_Roll",
+      "Female_Run",
+      "Female_RunningJump",
+      "Female_Sitting",
+      "Female_Standing",
+      "Female_SwordSlash",
+      "Female_Walk"
+    ]
+  },
+  {
+    "name": "Apple",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Apple.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Apple.glb",
+    "relative_glb_path": "food/Blends/Apple.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Apple_Green",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Apple_Green.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Apple_Green.glb",
+    "relative_glb_path": "food/Blends/Apple_Green.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Avocado",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Avocado.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Avocado.glb",
+    "relative_glb_path": "food/Blends/Avocado.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Avocado_Empty",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Avocado_Empty.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Avocado_Empty.glb",
+    "relative_glb_path": "food/Blends/Avocado_Empty.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bacon_Burned",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bacon_Burned.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bacon_Burned.glb",
+    "relative_glb_path": "food/Blends/Bacon_Burned.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bacon_Cooked",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bacon_Cooked.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bacon_Cooked.glb",
+    "relative_glb_path": "food/Blends/Bacon_Cooked.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bacon_Uncooked",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bacon_Uncooked.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bacon_Uncooked.glb",
+    "relative_glb_path": "food/Blends/Bacon_Uncooked.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Banana",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Banana.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Banana.glb",
+    "relative_glb_path": "food/Blends/Banana.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bottle1",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bottle1.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bottle1.glb",
+    "relative_glb_path": "food/Blends/Bottle1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bottle2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bottle2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bottle2.glb",
+    "relative_glb_path": "food/Blends/Bottle2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bread",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bread.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bread.glb",
+    "relative_glb_path": "food/Blends/Bread.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bread_Slice",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Bread_Slice.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Bread_Slice.glb",
+    "relative_glb_path": "food/Blends/Bread_Slice.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Broccoli",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Broccoli.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Broccoli.glb",
+    "relative_glb_path": "food/Blends/Broccoli.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Burger",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Burger.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Burger.glb",
+    "relative_glb_path": "food/Blends/Burger.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BurgerLarge",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\BurgerLarge.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\BurgerLarge.glb",
+    "relative_glb_path": "food/Blends/BurgerLarge.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BurgerPatty_Burned",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\BurgerPatty_Burned.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\BurgerPatty_Burned.glb",
+    "relative_glb_path": "food/Blends/BurgerPatty_Burned.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BurgerPatty_Cooked",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\BurgerPatty_Cooked.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\BurgerPatty_Cooked.glb",
+    "relative_glb_path": "food/Blends/BurgerPatty_Cooked.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BurgerPatty_Raw",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\BurgerPatty_Raw.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\BurgerPatty_Raw.glb",
+    "relative_glb_path": "food/Blends/BurgerPatty_Raw.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Burger_Bread",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Burger_Bread.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Burger_Bread.glb",
+    "relative_glb_path": "food/Blends/Burger_Bread.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Carrot",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Carrot.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Carrot.glb",
+    "relative_glb_path": "food/Blends/Carrot.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Cheeseburger",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Cheeseburger.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Cheeseburger.glb",
+    "relative_glb_path": "food/Blends/Cheeseburger.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Cheese_Singles",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Cheese_Singles.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Cheese_Singles.glb",
+    "relative_glb_path": "food/Blends/Cheese_Singles.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "ChickenLeg",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\ChickenLeg.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\ChickenLeg.glb",
+    "relative_glb_path": "food/Blends/ChickenLeg.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "ChocolateBar",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\ChocolateBar.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\ChocolateBar.glb",
+    "relative_glb_path": "food/Blends/ChocolateBar.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Chopsticks",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Chopsticks.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Chopsticks.glb",
+    "relative_glb_path": "food/Blends/Chopsticks.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Coconut",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Coconut.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Coconut.glb",
+    "relative_glb_path": "food/Blends/Coconut.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Coconut_Half",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Coconut_Half.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Coconut_Half.glb",
+    "relative_glb_path": "food/Blends/Coconut_Half.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "CookingPot",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\CookingPot.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\CookingPot.glb",
+    "relative_glb_path": "food/Blends/CookingPot.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "CookingPot2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\CookingPot2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\CookingPot2.glb",
+    "relative_glb_path": "food/Blends/CookingPot2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "CookingPot2_Soup",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\CookingPot2_Soup.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\CookingPot2_Soup.glb",
+    "relative_glb_path": "food/Blends/CookingPot2_Soup.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "CookingPot_Soup",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\CookingPot_Soup.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\CookingPot_Soup.glb",
+    "relative_glb_path": "food/Blends/CookingPot_Soup.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Corndog",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Corndog.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Corndog.glb",
+    "relative_glb_path": "food/Blends/Corndog.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Croissant",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Croissant.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Croissant.glb",
+    "relative_glb_path": "food/Blends/Croissant.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Cupcake",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Cupcake.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Cupcake.glb",
+    "relative_glb_path": "food/Blends/Cupcake.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Donut1",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Donut1.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Donut1.glb",
+    "relative_glb_path": "food/Blends/Donut1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Donut2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Donut2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Donut2.glb",
+    "relative_glb_path": "food/Blends/Donut2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Donut3",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Donut3.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Donut3.glb",
+    "relative_glb_path": "food/Blends/Donut3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Donut4",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Donut4.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Donut4.glb",
+    "relative_glb_path": "food/Blends/Donut4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DoubleCheeseburger",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\DoubleCheeseburger.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\DoubleCheeseburger.glb",
+    "relative_glb_path": "food/Blends/DoubleCheeseburger.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Eggplant",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Eggplant.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Eggplant.glb",
+    "relative_glb_path": "food/Blends/Eggplant.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Egg_Burned",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Egg_Burned.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Egg_Burned.glb",
+    "relative_glb_path": "food/Blends/Egg_Burned.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Egg_Fried",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Egg_Fried.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Egg_Fried.glb",
+    "relative_glb_path": "food/Blends/Egg_Fried.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Egg_Whole",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Egg_Whole.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Egg_Whole.glb",
+    "relative_glb_path": "food/Blends/Egg_Whole.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Egg_Whole_White",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Egg_Whole_White.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Egg_Whole_White.glb",
+    "relative_glb_path": "food/Blends/Egg_Whole_White.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Fish",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Fish.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Fish.glb",
+    "relative_glb_path": "food/Blends/Fish.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "FishBone",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\FishBone.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\FishBone.glb",
+    "relative_glb_path": "food/Blends/FishBone.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Fork",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Fork.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Fork.glb",
+    "relative_glb_path": "food/Blends/Fork.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Fries",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Fries.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Fries.glb",
+    "relative_glb_path": "food/Blends/Fries.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "FryingPan",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\FryingPan.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\FryingPan.glb",
+    "relative_glb_path": "food/Blends/FryingPan.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Hotdog",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Hotdog.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Hotdog.glb",
+    "relative_glb_path": "food/Blends/Hotdog.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Hotdog_Bun",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Hotdog_Bun.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Hotdog_Bun.glb",
+    "relative_glb_path": "food/Blends/Hotdog_Bun.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_1",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_1.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_1.glb",
+    "relative_glb_path": "food/Blends/IceCream_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_2.glb",
+    "relative_glb_path": "food/Blends/IceCream_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_3",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_3.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_3.glb",
+    "relative_glb_path": "food/Blends/IceCream_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_4",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_4.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_4.glb",
+    "relative_glb_path": "food/Blends/IceCream_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_Cone",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_Cone.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_Cone.glb",
+    "relative_glb_path": "food/Blends/IceCream_Cone.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "IceCream_Cone2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\IceCream_Cone2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\IceCream_Cone2.glb",
+    "relative_glb_path": "food/Blends/IceCream_Cone2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Jar_Large",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Jar_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Jar_Large.glb",
+    "relative_glb_path": "food/Blends/Jar_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "KetchupBottle",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\KetchupBottle.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\KetchupBottle.glb",
+    "relative_glb_path": "food/Blends/KetchupBottle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "KetchupMustard",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\KetchupMustard.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\KetchupMustard.glb",
+    "relative_glb_path": "food/Blends/KetchupMustard.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Knife",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Knife.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Knife.glb",
+    "relative_glb_path": "food/Blends/Knife.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Lettuce",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Lettuce.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Lettuce.glb",
+    "relative_glb_path": "food/Blends/Lettuce.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Lettuce_Whole",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Lettuce_Whole.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Lettuce_Whole.glb",
+    "relative_glb_path": "food/Blends/Lettuce_Whole.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MayoBottle",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\MayoBottle.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\MayoBottle.glb",
+    "relative_glb_path": "food/Blends/MayoBottle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Mushroom",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Mushroom.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Mushroom.glb",
+    "relative_glb_path": "food/Blends/Mushroom.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Mushroom_Sliced",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Mushroom_Sliced.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Mushroom_Sliced.glb",
+    "relative_glb_path": "food/Blends/Mushroom_Sliced.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MustardBottle",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\MustardBottle.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\MustardBottle.glb",
+    "relative_glb_path": "food/Blends/MustardBottle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Orange",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Orange.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Orange.glb",
+    "relative_glb_path": "food/Blends/Orange.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pancake",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pancake.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pancake.glb",
+    "relative_glb_path": "food/Blends/Pancake.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pancakes_Stack",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pancakes_Stack.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pancakes_Stack.glb",
+    "relative_glb_path": "food/Blends/Pancakes_Stack.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PeanutButter",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\PeanutButter.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\PeanutButter.glb",
+    "relative_glb_path": "food/Blends/PeanutButter.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PeanutButter_2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\PeanutButter_2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\PeanutButter_2.glb",
+    "relative_glb_path": "food/Blends/PeanutButter_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pepper_Green",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pepper_Green.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pepper_Green.glb",
+    "relative_glb_path": "food/Blends/Pepper_Green.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pepper_Red",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pepper_Red.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pepper_Red.glb",
+    "relative_glb_path": "food/Blends/Pepper_Red.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pizza",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pizza.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pizza.glb",
+    "relative_glb_path": "food/Blends/Pizza.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pizza_Burned",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pizza_Burned.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pizza_Burned.glb",
+    "relative_glb_path": "food/Blends/Pizza_Burned.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pizza_Slice",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pizza_Slice.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pizza_Slice.glb",
+    "relative_glb_path": "food/Blends/Pizza_Slice.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Plate.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Plate.glb",
+    "relative_glb_path": "food/Blends/Plate.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Plate2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Plate2.glb",
+    "relative_glb_path": "food/Blends/Plate2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate_Square",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Plate_Square.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Plate_Square.glb",
+    "relative_glb_path": "food/Blends/Plate_Square.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Popsicle_Chocolate",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Popsicle_Chocolate.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Popsicle_Chocolate.glb",
+    "relative_glb_path": "food/Blends/Popsicle_Chocolate.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Popsicle_Multiple",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Popsicle_Multiple.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Popsicle_Multiple.glb",
+    "relative_glb_path": "food/Blends/Popsicle_Multiple.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Popsicle_Strawberry",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Popsicle_Strawberry.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Popsicle_Strawberry.glb",
+    "relative_glb_path": "food/Blends/Popsicle_Strawberry.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Pumpkin",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Pumpkin.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Pumpkin.glb",
+    "relative_glb_path": "food/Blends/Pumpkin.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sashimi_Salmon",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sashimi_Salmon.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sashimi_Salmon.glb",
+    "relative_glb_path": "food/Blends/Sashimi_Salmon.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sashimi_Salmon2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sashimi_Salmon2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sashimi_Salmon2.glb",
+    "relative_glb_path": "food/Blends/Sashimi_Salmon2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sausage_Cooked",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sausage_Cooked.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sausage_Cooked.glb",
+    "relative_glb_path": "food/Blends/Sausage_Cooked.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sausage_Raw",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sausage_Raw.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sausage_Raw.glb",
+    "relative_glb_path": "food/Blends/Sausage_Raw.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Soda",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Soda.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Soda.glb",
+    "relative_glb_path": "food/Blends/Soda.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SoySauce",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\SoySauce.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\SoySauce.glb",
+    "relative_glb_path": "food/Blends/SoySauce.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Spoon",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Spoon.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Spoon.glb",
+    "relative_glb_path": "food/Blends/Spoon.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Steak",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Steak.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Steak.glb",
+    "relative_glb_path": "food/Blends/Steak.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Steak_burned",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Steak_burned.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Steak_burned.glb",
+    "relative_glb_path": "food/Blends/Steak_burned.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sushi_Nigiri1",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sushi_Nigiri1.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sushi_Nigiri1.glb",
+    "relative_glb_path": "food/Blends/Sushi_Nigiri1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sushi_Nigiri2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sushi_Nigiri2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sushi_Nigiri2.glb",
+    "relative_glb_path": "food/Blends/Sushi_Nigiri2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sushi_NigiriOctopus",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sushi_NigiriOctopus.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sushi_NigiriOctopus.glb",
+    "relative_glb_path": "food/Blends/Sushi_NigiriOctopus.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sushi_Roll1",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sushi_Roll1.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sushi_Roll1.glb",
+    "relative_glb_path": "food/Blends/Sushi_Roll1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Sushi_Roll2",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Sushi_Roll2.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Sushi_Roll2.glb",
+    "relative_glb_path": "food/Blends/Sushi_Roll2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Tentacle",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Tentacle.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Tentacle.glb",
+    "relative_glb_path": "food/Blends/Tentacle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Tomato",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Tomato.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Tomato.glb",
+    "relative_glb_path": "food/Blends/Tomato.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Tomato_Slice",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Tomato_Slice.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Tomato_Slice.glb",
+    "relative_glb_path": "food/Blends/Tomato_Slice.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Turnip",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Turnip.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Turnip.glb",
+    "relative_glb_path": "food/Blends/Turnip.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Waffle",
+    "category": "food",
+    "source_blend": "D:\\Models\\food\\Blends\\Waffle.blend",
+    "glb_path": "D:\\Models\\glb models\\food\\Blends\\Waffle.glb",
+    "relative_glb_path": "food/Blends/Waffle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "P90",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\P90.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\P90.glb",
+    "relative_glb_path": "guns/Blends/P90.glb",
+    "is_rigged": true,
+    "animations": [
+      "Fire",
+      "Reload"
+    ]
+  },
+  {
+    "name": "Pistol",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\Pistol.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\Pistol.glb",
+    "relative_glb_path": "guns/Blends/Pistol.glb",
+    "is_rigged": true,
+    "animations": [
+      "Fire",
+      "Reload",
+      "Slide"
+    ]
+  },
+  {
+    "name": "Revolver",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\Revolver.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\Revolver.glb",
+    "relative_glb_path": "guns/Blends/Revolver.glb",
+    "is_rigged": true,
+    "animations": [
+      "Fire",
+      "Reload"
+    ]
+  },
+  {
+    "name": "Rifle",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\Rifle.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\Rifle.glb",
+    "relative_glb_path": "guns/Blends/Rifle.glb",
+    "is_rigged": true,
+    "animations": [
+      "FireWBullet",
+      "FireWOBullet",
+      "Reload"
+    ]
+  },
+  {
+    "name": "Shotgun",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\Shotgun.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\Shotgun.glb",
+    "relative_glb_path": "guns/Blends/Shotgun.glb",
+    "is_rigged": true,
+    "animations": [
+      "FireWBullet",
+      "FireWOBullet",
+      "Reload"
+    ]
+  },
+  {
+    "name": "SniperRifle",
+    "category": "guns",
+    "source_blend": "D:\\Models\\guns\\Blends\\SniperRifle.blend",
+    "glb_path": "D:\\Models\\glb models\\guns\\Blends\\SniperRifle.glb",
+    "relative_glb_path": "guns/Blends/SniperRifle.glb",
+    "is_rigged": true,
+    "animations": [
+      "FireWBullet",
+      "FireWOBullet",
+      "Reload"
+    ]
+  },
+  {
+    "name": "Bathroom_Bathtub",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Bathtub.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Bathtub.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Bathtub.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Mirror1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Mirror1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Mirror1.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Mirror1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Mirror2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Mirror2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Mirror2.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Mirror2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Shower1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Shower1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Shower1.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Shower1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Sink",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Sink.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Sink.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Sink.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Toilet",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Toilet.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Toilet.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Toilet.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Toilet2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Toilet2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Toilet2.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Toilet2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_ToiletPaper",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_ToiletPaper.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_ToiletPaper.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_ToiletPaper.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_ToiletPaperPile",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_ToiletPaperPile.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_ToiletPaperPile.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_ToiletPaperPile.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_Towel",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_Towel.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_Towel.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_Towel.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bathroom_WashingMachine",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bathroom_WashingMachine.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bathroom_WashingMachine.glb",
+    "relative_glb_path": "interiors/Blends/Bathroom_WashingMachine.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bed_Bunk",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bed_Bunk.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bed_Bunk.glb",
+    "relative_glb_path": "interiors/Blends/Bed_Bunk.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bed_King",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bed_King.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bed_King.glb",
+    "relative_glb_path": "interiors/Blends/Bed_King.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bed_Single",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bed_Single.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bed_Single.glb",
+    "relative_glb_path": "interiors/Blends/Bed_Single.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bookshelf",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Bookshelf.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Bookshelf.glb",
+    "relative_glb_path": "interiors/Blends/Bookshelf.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Carpet_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Carpet_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Carpet_1.glb",
+    "relative_glb_path": "interiors/Blends/Carpet_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Carpet_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Carpet_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Carpet_2.glb",
+    "relative_glb_path": "interiors/Blends/Carpet_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Carpet_Round",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Carpet_Round.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Carpet_Round.glb",
+    "relative_glb_path": "interiors/Blends/Carpet_Round.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Chair_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Chair_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Chair_1.glb",
+    "relative_glb_path": "interiors/Blends/Chair_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Chair_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Chair_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Chair_2.glb",
+    "relative_glb_path": "interiors/Blends/Chair_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Chair_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Chair_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Chair_3.glb",
+    "relative_glb_path": "interiors/Blends/Chair_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Chair_4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Chair_4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Chair_4.glb",
+    "relative_glb_path": "interiors/Blends/Chair_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Column_Round1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Column_Round1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Column_Round1.glb",
+    "relative_glb_path": "interiors/Blends/Column_Round1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Column_Round2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Column_Round2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Column_Round2.glb",
+    "relative_glb_path": "interiors/Blends/Column_Round2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Column_Round3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Column_Round3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Column_Round3.glb",
+    "relative_glb_path": "interiors/Blends/Column_Round3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Column_SquareBig",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Column_SquareBig.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Column_SquareBig.glb",
+    "relative_glb_path": "interiors/Blends/Column_SquareBig.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Column_SquareSmall",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Column_SquareSmall.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Column_SquareSmall.glb",
+    "relative_glb_path": "interiors/Blends/Column_SquareSmall.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_L",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_L.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_L.glb",
+    "relative_glb_path": "interiors/Blends/Couch_L.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Large1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Large1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Large1.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Large1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Large2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Large2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Large2.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Large2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Large3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Large3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Large3.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Large3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Medium1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Medium1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Medium1.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Medium1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Medium2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Medium2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Medium2.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Medium2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Small1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Small1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Small1.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Small1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Couch_Small2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Couch_Small2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Couch_Small2.glb",
+    "relative_glb_path": "interiors/Blends/Couch_Small2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Curtains_Double",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Curtains_Double.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Curtains_Double.glb",
+    "relative_glb_path": "interiors/Blends/Curtains_Double.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Curtains_Single",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Curtains_Single.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Curtains_Single.glb",
+    "relative_glb_path": "interiors/Blends/Curtains_Single.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_1.glb",
+    "relative_glb_path": "interiors/Blends/Door_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_2.glb",
+    "relative_glb_path": "interiors/Blends/Door_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_3.glb",
+    "relative_glb_path": "interiors/Blends/Door_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_4.glb",
+    "relative_glb_path": "interiors/Blends/Door_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_5",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_5.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_5.glb",
+    "relative_glb_path": "interiors/Blends/Door_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_6",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_6.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_6.glb",
+    "relative_glb_path": "interiors/Blends/Door_6.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_7",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_7.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_7.glb",
+    "relative_glb_path": "interiors/Blends/Door_7.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_8",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_8.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_8.glb",
+    "relative_glb_path": "interiors/Blends/Door_8.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_9",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_9.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_9.glb",
+    "relative_glb_path": "interiors/Blends/Door_9.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Door_Double",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Door_Double.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Door_Double.glb",
+    "relative_glb_path": "interiors/Blends/Door_Double.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Drawer_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Drawer_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Drawer_1.glb",
+    "relative_glb_path": "interiors/Blends/Drawer_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Drawer_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Drawer_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Drawer_2.glb",
+    "relative_glb_path": "interiors/Blends/Drawer_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Drawer_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Drawer_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Drawer_3.glb",
+    "relative_glb_path": "interiors/Blends/Drawer_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Drawer_4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Drawer_4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Drawer_4.glb",
+    "relative_glb_path": "interiors/Blends/Drawer_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Drawer_5",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Drawer_5.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Drawer_5.glb",
+    "relative_glb_path": "interiors/Blends/Drawer_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Fireplace",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Fireplace.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Fireplace.glb",
+    "relative_glb_path": "interiors/Blends/Fireplace.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Fork",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Fork.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Fork.glb",
+    "relative_glb_path": "interiors/Blends/Fork.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_1.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_2.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_3.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_4.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_5",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_5.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_5.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_6",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_6.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_6.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_6.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_7",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_7.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_7.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_7.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Houseplant_8",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Houseplant_8.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Houseplant_8.glb",
+    "relative_glb_path": "interiors/Blends/Houseplant_8.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_1Drawers",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_1Drawers.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_1Drawers.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_1Drawers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_2Drawers",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_2Drawers.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_2Drawers.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_2Drawers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_3Drawers",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_3Drawers.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_3Drawers.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_3Drawers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Cabinet1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Cabinet1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Cabinet1.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Cabinet1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Cabinet2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Cabinet2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Cabinet2.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Cabinet2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_CabinetSmall",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_CabinetSmall.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_CabinetSmall.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_CabinetSmall.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Fridge",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Fridge.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Fridge.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Fridge.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Oven",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Oven.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Oven.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Oven.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Oven_Large",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Oven_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Oven_Large.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Oven_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Kitchen_Sink",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Kitchen_Sink.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Kitchen_Sink.glb",
+    "relative_glb_path": "interiors/Blends/Kitchen_Sink.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Knife",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Knife.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Knife.glb",
+    "relative_glb_path": "interiors/Blends/Knife.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling1.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling2.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling3.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling4.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling5",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling5.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling5.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Ceiling6",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Ceiling6.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Ceiling6.glb",
+    "relative_glb_path": "interiors/Blends/Light_Ceiling6.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_CeilingSingle",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_CeilingSingle.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_CeilingSingle.glb",
+    "relative_glb_path": "interiors/Blends/Light_CeilingSingle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Chandelier",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Chandelier.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Chandelier.glb",
+    "relative_glb_path": "interiors/Blends/Light_Chandelier.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Cube",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Cube.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Cube.glb",
+    "relative_glb_path": "interiors/Blends/Light_Cube.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Cube2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Cube2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Cube2.glb",
+    "relative_glb_path": "interiors/Blends/Light_Cube2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Desk",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Desk.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Desk.glb",
+    "relative_glb_path": "interiors/Blends/Light_Desk.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Floor1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Floor1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Floor1.glb",
+    "relative_glb_path": "interiors/Blends/Light_Floor1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Floor2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Floor2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Floor2.glb",
+    "relative_glb_path": "interiors/Blends/Light_Floor2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Floor3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Floor3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Floor3.glb",
+    "relative_glb_path": "interiors/Blends/Light_Floor3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Floor4",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Floor4.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Floor4.glb",
+    "relative_glb_path": "interiors/Blends/Light_Floor4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Icosahedron",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Icosahedron.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Icosahedron.glb",
+    "relative_glb_path": "interiors/Blends/Light_Icosahedron.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Icosahedron2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Icosahedron2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Icosahedron2.glb",
+    "relative_glb_path": "interiors/Blends/Light_Icosahedron2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Small",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Small.glb",
+    "relative_glb_path": "interiors/Blends/Light_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Stand1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Stand1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Stand1.glb",
+    "relative_glb_path": "interiors/Blends/Light_Stand1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Light_Stand2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Light_Stand2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Light_Stand2.glb",
+    "relative_glb_path": "interiors/Blends/Light_Stand2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NightStand_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\NightStand_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\NightStand_1.glb",
+    "relative_glb_path": "interiors/Blends/NightStand_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NightStand_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\NightStand_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\NightStand_2.glb",
+    "relative_glb_path": "interiors/Blends/NightStand_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NightStand_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\NightStand_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\NightStand_3.glb",
+    "relative_glb_path": "interiors/Blends/NightStand_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Plate_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Plate_1.glb",
+    "relative_glb_path": "interiors/Blends/Plate_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Plate_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Plate_2.glb",
+    "relative_glb_path": "interiors/Blends/Plate_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plate_3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Plate_3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Plate_3.glb",
+    "relative_glb_path": "interiors/Blends/Plate_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_1.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_2.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_Large",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_Large.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_Small1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_Small1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_Small1.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_Small1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_Small2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_Small2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_Small2.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_Small2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shelf_Small3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Shelf_Small3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Shelf_Small3.glb",
+    "relative_glb_path": "interiors/Blends/Shelf_Small3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Spoon",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Spoon.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Spoon.glb",
+    "relative_glb_path": "interiors/Blends/Spoon.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Stool",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Stool.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Stool.glb",
+    "relative_glb_path": "interiors/Blends/Stool.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Table_RoundLarge",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Table_RoundLarge.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Table_RoundLarge.glb",
+    "relative_glb_path": "interiors/Blends/Table_RoundLarge.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Table_RoundSmall",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Table_RoundSmall.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Table_RoundSmall.glb",
+    "relative_glb_path": "interiors/Blends/Table_RoundSmall.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Table_RoundSmall2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Table_RoundSmall2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Table_RoundSmall2.glb",
+    "relative_glb_path": "interiors/Blends/Table_RoundSmall2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Trashcan_Cylindric",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Trashcan_Cylindric.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Trashcan_Cylindric.glb",
+    "relative_glb_path": "interiors/Blends/Trashcan_Cylindric.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Trashcan_Green",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Trashcan_Green.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Trashcan_Green.glb",
+    "relative_glb_path": "interiors/Blends/Trashcan_Green.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Trashcan_Large",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Trashcan_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Trashcan_Large.glb",
+    "relative_glb_path": "interiors/Blends/Trashcan_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Trashcan_Small1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Trashcan_Small1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Trashcan_Small1.glb",
+    "relative_glb_path": "interiors/Blends/Trashcan_Small1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Trashcan_Small2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Trashcan_Small2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Trashcan_Small2.glb",
+    "relative_glb_path": "interiors/Blends/Trashcan_Small2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Large1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Large1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Large1.glb",
+    "relative_glb_path": "interiors/Blends/Window_Large1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Large2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Large2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Large2.glb",
+    "relative_glb_path": "interiors/Blends/Window_Large2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Round1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Round1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Round1.glb",
+    "relative_glb_path": "interiors/Blends/Window_Round1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Round2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Round2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Round2.glb",
+    "relative_glb_path": "interiors/Blends/Window_Round2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Round3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Round3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Round3.glb",
+    "relative_glb_path": "interiors/Blends/Window_Round3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Small1",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Small1.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Small1.glb",
+    "relative_glb_path": "interiors/Blends/Window_Small1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Small2",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Small2.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Small2.glb",
+    "relative_glb_path": "interiors/Blends/Window_Small2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Window_Small3",
+    "category": "interiors",
+    "source_blend": "D:\\Models\\interiors\\Blends\\Window_Small3.blend",
+    "glb_path": "D:\\Models\\glb models\\interiors\\Blends\\Window_Small3.glb",
+    "relative_glb_path": "interiors/Blends/Window_Small3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Male_Casual",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Male_Casual.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Male_Casual.glb",
+    "relative_glb_path": "male/Blends/Male_Casual.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Male_LongSleeve",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Male_LongSleeve.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Male_LongSleeve.glb",
+    "relative_glb_path": "male/Blends/Male_LongSleeve.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Male_Shirt",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Male_Shirt.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Male_Shirt.glb",
+    "relative_glb_path": "male/Blends/Male_Shirt.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Male_Suit",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Male_Suit.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Male_Suit.glb",
+    "relative_glb_path": "male/Blends/Male_Suit.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Smooth_Male_Casual",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Smooth_Male_Casual.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Smooth_Male_Casual.glb",
+    "relative_glb_path": "male/Blends/Smooth_Male_Casual.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Smooth_Male_LongSleeve",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Smooth_Male_LongSleeve.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Smooth_Male_LongSleeve.glb",
+    "relative_glb_path": "male/Blends/Smooth_Male_LongSleeve.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Smooth_Male_Shirt",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Smooth_Male_Shirt.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Smooth_Male_Shirt.glb",
+    "relative_glb_path": "male/Blends/Smooth_Male_Shirt.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Smooth_Male_Suit",
+    "category": "male",
+    "source_blend": "D:\\Models\\male\\Blends\\Smooth_Male_Suit.blend",
+    "glb_path": "D:\\Models\\glb models\\male\\Blends\\Smooth_Male_Suit.glb",
+    "relative_glb_path": "male/Blends/Smooth_Male_Suit.glb",
+    "is_rigged": true,
+    "animations": [
+      "Man_Clapping",
+      "Man_Death",
+      "Man_Idle",
+      "Man_Jump",
+      "Man_Punch",
+      "Man_Roll",
+      "Man_Run",
+      "Man_RunningJump",
+      "Man_Sitting",
+      "Man_Standing",
+      "Man_SwordSlash",
+      "Man_Walk"
+    ]
+  },
+  {
+    "name": "Adventurer",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Adventurer.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Adventurer.glb",
+    "relative_glb_path": "more men cahracter/Blends/Adventurer.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Beach",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Beach.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Beach.glb",
+    "relative_glb_path": "more men cahracter/Blends/Beach.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Casual_2",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Casual_2.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Casual_2.glb",
+    "relative_glb_path": "more men cahracter/Blends/Casual_2.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Casual_Hoodie",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Casual_Hoodie.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Casual_Hoodie.glb",
+    "relative_glb_path": "more men cahracter/Blends/Casual_Hoodie.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Farmer",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Farmer.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Farmer.glb",
+    "relative_glb_path": "more men cahracter/Blends/Farmer.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "King",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\King.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\King.glb",
+    "relative_glb_path": "more men cahracter/Blends/King.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Punk",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Punk.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Punk.glb",
+    "relative_glb_path": "more men cahracter/Blends/Punk.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Spacesuit",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Spacesuit.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Spacesuit.glb",
+    "relative_glb_path": "more men cahracter/Blends/Spacesuit.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Suit",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Suit.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Suit.glb",
+    "relative_glb_path": "more men cahracter/Blends/Suit.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Swat",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Swat.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Swat.glb",
+    "relative_glb_path": "more men cahracter/Blends/Swat.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Worker",
+    "category": "more men cahracter",
+    "source_blend": "D:\\Models\\more men cahracter\\Blends\\Worker.blend",
+    "glb_path": "D:\\Models\\glb models\\more men cahracter\\Blends\\Worker.glb",
+    "relative_glb_path": "more men cahracter/Blends/Worker.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "BirchTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\BirchTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\BirchTree_1.glb",
+    "relative_glb_path": "nature/Blends/BirchTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BirchTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\BirchTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\BirchTree_2.glb",
+    "relative_glb_path": "nature/Blends/BirchTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BirchTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\BirchTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\BirchTree_3.glb",
+    "relative_glb_path": "nature/Blends/BirchTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BirchTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\BirchTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\BirchTree_4.glb",
+    "relative_glb_path": "nature/Blends/BirchTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "BirchTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\BirchTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\BirchTree_5.glb",
+    "relative_glb_path": "nature/Blends/BirchTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush.glb",
+    "relative_glb_path": "nature/Blends/Bush.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush_Flowers",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush_Flowers.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush_Flowers.glb",
+    "relative_glb_path": "nature/Blends/Bush_Flowers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush_Large",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush_Large.glb",
+    "relative_glb_path": "nature/Blends/Bush_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush_Large_Flowers",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush_Large_Flowers.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush_Large_Flowers.glb",
+    "relative_glb_path": "nature/Blends/Bush_Large_Flowers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush_Small",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush_Small.glb",
+    "relative_glb_path": "nature/Blends/Bush_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bush_Small_Flowers",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Bush_Small_Flowers.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Bush_Small_Flowers.glb",
+    "relative_glb_path": "nature/Blends/Bush_Small_Flowers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_1.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_10",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_10.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_10.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_10.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_2.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_3.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_4.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_5.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_6",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_6.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_6.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_6.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_7",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_7.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_7.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_7.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_8",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_8.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_8.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_8.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "DeadTree_9",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\DeadTree_9.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\DeadTree_9.glb",
+    "relative_glb_path": "nature/Blends/DeadTree_9.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_1.glb",
+    "relative_glb_path": "nature/Blends/Flower_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_1_Clump",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_1_Clump.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_1_Clump.glb",
+    "relative_glb_path": "nature/Blends/Flower_1_Clump.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_2.glb",
+    "relative_glb_path": "nature/Blends/Flower_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_2_Clump",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_2_Clump.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_2_Clump.glb",
+    "relative_glb_path": "nature/Blends/Flower_2_Clump.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_3_Clump",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_3_Clump.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_3_Clump.glb",
+    "relative_glb_path": "nature/Blends/Flower_3_Clump.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_4_Clump",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_4_Clump.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_4_Clump.glb",
+    "relative_glb_path": "nature/Blends/Flower_4_Clump.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flower_5_Clump",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Flower_5_Clump.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Flower_5_Clump.glb",
+    "relative_glb_path": "nature/Blends/Flower_5_Clump.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Grass_Large",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Grass_Large.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Grass_Large.glb",
+    "relative_glb_path": "nature/Blends/Grass_Large.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Grass_Large_Extruded",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Grass_Large_Extruded.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Grass_Large_Extruded.glb",
+    "relative_glb_path": "nature/Blends/Grass_Large_Extruded.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Grass_Small",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Grass_Small.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Grass_Small.glb",
+    "relative_glb_path": "nature/Blends/Grass_Small.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MapleTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\MapleTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\MapleTree_1.glb",
+    "relative_glb_path": "nature/Blends/MapleTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MapleTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\MapleTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\MapleTree_2.glb",
+    "relative_glb_path": "nature/Blends/MapleTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MapleTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\MapleTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\MapleTree_3.glb",
+    "relative_glb_path": "nature/Blends/MapleTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MapleTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\MapleTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\MapleTree_4.glb",
+    "relative_glb_path": "nature/Blends/MapleTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "MapleTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\MapleTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\MapleTree_5.glb",
+    "relative_glb_path": "nature/Blends/MapleTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\NormalTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\NormalTree_1.glb",
+    "relative_glb_path": "nature/Blends/NormalTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\NormalTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\NormalTree_2.glb",
+    "relative_glb_path": "nature/Blends/NormalTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\NormalTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\NormalTree_3.glb",
+    "relative_glb_path": "nature/Blends/NormalTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\NormalTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\NormalTree_4.glb",
+    "relative_glb_path": "nature/Blends/NormalTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "NormalTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\NormalTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\NormalTree_5.glb",
+    "relative_glb_path": "nature/Blends/NormalTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PalmTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PalmTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PalmTree_1.glb",
+    "relative_glb_path": "nature/Blends/PalmTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PalmTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PalmTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PalmTree_2.glb",
+    "relative_glb_path": "nature/Blends/PalmTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PalmTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PalmTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PalmTree_3.glb",
+    "relative_glb_path": "nature/Blends/PalmTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PalmTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PalmTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PalmTree_4.glb",
+    "relative_glb_path": "nature/Blends/PalmTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PalmTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PalmTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PalmTree_5.glb",
+    "relative_glb_path": "nature/Blends/PalmTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Petals_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Petals_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Petals_1.glb",
+    "relative_glb_path": "nature/Blends/Petals_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Petals_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Petals_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Petals_2.glb",
+    "relative_glb_path": "nature/Blends/Petals_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Petals_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Petals_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Petals_3.glb",
+    "relative_glb_path": "nature/Blends/Petals_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Petals_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Petals_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Petals_4.glb",
+    "relative_glb_path": "nature/Blends/Petals_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PineTree_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PineTree_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PineTree_1.glb",
+    "relative_glb_path": "nature/Blends/PineTree_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PineTree_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PineTree_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PineTree_2.glb",
+    "relative_glb_path": "nature/Blends/PineTree_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PineTree_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PineTree_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PineTree_3.glb",
+    "relative_glb_path": "nature/Blends/PineTree_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PineTree_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PineTree_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PineTree_4.glb",
+    "relative_glb_path": "nature/Blends/PineTree_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "PineTree_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\PineTree_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\PineTree_5.glb",
+    "relative_glb_path": "nature/Blends/PineTree_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plant_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Plant_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Plant_1.glb",
+    "relative_glb_path": "nature/Blends/Plant_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plant_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Plant_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Plant_2.glb",
+    "relative_glb_path": "nature/Blends/Plant_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Plant_Flowers",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Plant_Flowers.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Plant_Flowers.glb",
+    "relative_glb_path": "nature/Blends/Plant_Flowers.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Rock_1",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Rock_1.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Rock_1.glb",
+    "relative_glb_path": "nature/Blends/Rock_1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Rock_2",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Rock_2.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Rock_2.glb",
+    "relative_glb_path": "nature/Blends/Rock_2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Rock_3",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Rock_3.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Rock_3.glb",
+    "relative_glb_path": "nature/Blends/Rock_3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Rock_4",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Rock_4.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Rock_4.glb",
+    "relative_glb_path": "nature/Blends/Rock_4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Rock_5",
+    "category": "nature",
+    "source_blend": "D:\\Models\\nature\\Blends\\Rock_5.blend",
+    "glb_path": "D:\\Models\\glb models\\nature\\Blends\\Rock_5.glb",
+    "relative_glb_path": "nature/Blends/Rock_5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Ambulance",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\Ambulance.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\Ambulance.glb",
+    "relative_glb_path": "public transport/Blends/Ambulance.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bicycle",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\Bicycle.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\Bicycle.glb",
+    "relative_glb_path": "public transport/Blends/Bicycle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bus",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\Bus.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\Bus.glb",
+    "relative_glb_path": "public transport/Blends/Bus.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SchoolBus",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\SchoolBus.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\SchoolBus.glb",
+    "relative_glb_path": "public transport/Blends/SchoolBus.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "SquareFrameBicycle",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\SquareFrameBicycle.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\SquareFrameBicycle.glb",
+    "relative_glb_path": "public transport/Blends/SquareFrameBicycle.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Taxi",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\Taxi.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\Taxi.glb",
+    "relative_glb_path": "public transport/Blends/Taxi.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "TrafficCone",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\TrafficCone.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\TrafficCone.glb",
+    "relative_glb_path": "public transport/Blends/TrafficCone.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "TrafficLight",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\TrafficLight.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\TrafficLight.glb",
+    "relative_glb_path": "public transport/Blends/TrafficLight.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "TrafficSign1",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\TrafficSign1.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\TrafficSign1.glb",
+    "relative_glb_path": "public transport/Blends/TrafficSign1.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "TrafficSign2",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\TrafficSign2.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\TrafficSign2.glb",
+    "relative_glb_path": "public transport/Blends/TrafficSign2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "TrafficSign3",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\TrafficSign3.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\TrafficSign3.glb",
+    "relative_glb_path": "public transport/Blends/TrafficSign3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Train",
+    "category": "public transport",
+    "source_blend": "D:\\Models\\public transport\\Blends\\Train.blend",
+    "glb_path": "D:\\Models\\glb models\\public transport\\Blends\\Train.glb",
+    "relative_glb_path": "public transport/Blends/Train.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Bank",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\Bank.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\Bank.glb",
+    "relative_glb_path": "simplw buldinig/Blends/Bank.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flat",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\Flat.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\Flat.glb",
+    "relative_glb_path": "simplw buldinig/Blends/Flat.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Flat2",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\Flat2.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\Flat2.glb",
+    "relative_glb_path": "simplw buldinig/Blends/Flat2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Hospital",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\Hospital.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\Hospital.glb",
+    "relative_glb_path": "simplw buldinig/Blends/Hospital.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\House.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\House.glb",
+    "relative_glb_path": "simplw buldinig/Blends/House.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House2",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\House2.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\House2.glb",
+    "relative_glb_path": "simplw buldinig/Blends/House2.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House3",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\House3.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\House3.glb",
+    "relative_glb_path": "simplw buldinig/Blends/House3.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House4",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\House4.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\House4.glb",
+    "relative_glb_path": "simplw buldinig/Blends/House4.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "House5",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\House5.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\House5.glb",
+    "relative_glb_path": "simplw buldinig/Blends/House5.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Shop",
+    "category": "simplw buldinig",
+    "source_blend": "D:\\Models\\simplw buldinig\\Blends\\Shop.blend",
+    "glb_path": "D:\\Models\\glb models\\simplw buldinig\\Blends\\Shop.glb",
+    "relative_glb_path": "simplw buldinig/Blends/Shop.glb",
+    "is_rigged": false,
+    "animations": []
+  },
+  {
+    "name": "Adventurer",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Adventurer.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Adventurer.glb",
+    "relative_glb_path": "ultimate female/Blends/Adventurer.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Casual",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Casual.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Casual.glb",
+    "relative_glb_path": "ultimate female/Blends/Casual.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Formal",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Formal.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Formal.glb",
+    "relative_glb_path": "ultimate female/Blends/Formal.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Medieval",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Medieval.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Medieval.glb",
+    "relative_glb_path": "ultimate female/Blends/Medieval.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Punk",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Punk.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Punk.glb",
+    "relative_glb_path": "ultimate female/Blends/Punk.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "SciFi",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\SciFi.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\SciFi.glb",
+    "relative_glb_path": "ultimate female/Blends/SciFi.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Soldier",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Soldier.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Soldier.glb",
+    "relative_glb_path": "ultimate female/Blends/Soldier.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Suit",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Suit.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Suit.glb",
+    "relative_glb_path": "ultimate female/Blends/Suit.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Witch",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Witch.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Witch.glb",
+    "relative_glb_path": "ultimate female/Blends/Witch.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  },
+  {
+    "name": "Worker",
+    "category": "ultimate female",
+    "source_blend": "D:\\Models\\ultimate female\\Blends\\Worker.blend",
+    "glb_path": "D:\\Models\\glb models\\ultimate female\\Blends\\Worker.glb",
+    "relative_glb_path": "ultimate female/Blends/Worker.glb",
+    "is_rigged": true,
+    "animations": [
+      "Death",
+      "Gun_Shoot",
+      "HitRecieve",
+      "HitRecieve_2",
+      "Idle",
+      "Idle_Gun",
+      "Idle_Gun_Pointing",
+      "Idle_Gun_Shoot",
+      "Idle_Neutral",
+      "Idle_Sword",
+      "Interact",
+      "Kick_Left",
+      "Kick_Right",
+      "Punch_Left",
+      "Punch_Right",
+      "Roll",
+      "Run",
+      "Run_Back",
+      "Run_Left",
+      "Run_Right",
+      "Run_Shoot",
+      "Sword_Slash",
+      "Walk",
+      "Wave"
+    ]
+  }
+]
